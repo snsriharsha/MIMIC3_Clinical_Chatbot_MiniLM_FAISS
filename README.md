@@ -5,7 +5,7 @@ This Jupyter Notebook demonstrates a clinical information retrieval chatbot buil
 ## Key Features
 - Cleans and preprocesses MIMIC-III `NOTEEVENTS` data
 - Embeds clinical notes using MiniLM sentence transformer
-- Uses FAISS for fast nearest-neighbor search
+- Uses FAISS for fast nearest-neighbour search
 - Responds to user queries with the most relevant patient notes
 
 ## Dependencies
